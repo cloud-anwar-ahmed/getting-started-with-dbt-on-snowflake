@@ -307,6 +307,7 @@ FROM @tasty_bytes_dbt_db.public.s3load/raw_pos/order_header/;
 -- order_detail table load
 COPY INTO tasty_bytes_dbt_db.raw.order_detail
 FROM @tasty_bytes_dbt_db.public.s3load/raw_pos/order_detail/;
+--edit
 
 -- =============================================================================
 -- Setup complete
